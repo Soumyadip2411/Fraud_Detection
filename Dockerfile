@@ -38,4 +38,9 @@ HEALTHCHECK CMD curl --fail http://localhost:${PORT}/_stcore/health || exit 1
 
 # Run the Streamlit app (bind to dynamic PORT if provided)
 # Using shell form so ${PORT} expands at runtime
-CMD sh -c "streamlit run project.py --server.port=${PORT:-8501} --server.address=0.0.0.0"
+CMD sh -c "streamlit run project.py \
+  --server.port=${PORT:-8501} \
+  --server.address=0.0.0.0 \
+  --server.headless=true \
+  --server.baseUrlPath=/ \
+  --server.enableCORS=false"
