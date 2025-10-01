@@ -12,7 +12,7 @@ env/
 ENV/
 .venv/
 
-# Streamlit
+# Streamlit local state
 .streamlit/
 
 # Logs
@@ -51,4 +51,4 @@ node_modules/
 .env
 .env.*
 
-# Project-specific: keep model file tracked (do NOT ignore *.pkl)
+# Keep model files tracked (do NOT ignore *.pkl)
