@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual envs
+venv/
+env/
+ENV/
+.venv/
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Bytecode / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vercel local state
+.vercel/
+
+# Docker local artifacts
+*.pid
+
+# Node/npm incidental
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Project-specific: keep model file tracked (do NOT ignore *.pkl)
